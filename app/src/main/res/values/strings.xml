@@ -1,0 +1,4 @@
+<resources>
+    <!-- Telefonun ana ekranında ve Play Store'da görünecek isim -->
+    <string name="app_name">SecondBrain</string>
+</resources>
